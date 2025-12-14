@@ -348,7 +348,6 @@ This enables auditability and repeatable analysis.
 - Security engineers
 - Cloud security architects
 - AI security / LLM platform teams
-- Recruiters evaluating applied AI security skills
 
 ---
 
